@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171a1e"><meta name="description" content="MP Carpentering installs carpet, vinyl, laminate, LVT and turf for South Florida events and interiors."><title>MP Carpentering | South Florida flooring installation</title><link rel="stylesheet" href="./style.css"><script src="./contact.js" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171a1e"><meta name="description" content="MP Carpentering installs carpet, vinyl, laminate, LVT and turf for South Florida events and interiors."><title>MP Carpentering | South Florida flooring installation</title><link rel="stylesheet" href="./style.css"><script src="./materials.js" defer></script><script src="./contact.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap top"><a class="brand" href="./" aria-label="MP Carpentering home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>MP Carpentering</a><nav aria-label="Main navigation"><a href="#work">Our work</a><a href="#materials">Materials</a><a class="nav-contact" href="#contact">Get in touch</a></nav></div></header>
 <main id="main"><section class="hero">
@@ -18,50 +18,33 @@
   <div class="wrap material-inner">
     <div class="material-heading">
       <h2>What we install</h2>
-      <p class="material-note">Explore sample colors, patterns, and textures.</p>
+      <p class="material-note">Hover or tap a material to preview its texture.</p>
     </div>
     <div class="material-list">
-        <details name="installation-material" open>
-          <summary><img class="material-icon" src="./assets/materials/dirty_carpet.jpg" alt="" width="42" height="42"><span>Carpet</span><i class="disclosure" aria-hidden="true"></i></summary>
-          <div class="swatches">
-            <figure><img src="./assets/materials/dirty_carpet.jpg" alt="Carpet pile texture reference" loading="lazy" width="520" height="520"><figcaption>Carpet pile</figcaption></figure>
-            <figure><img src="./assets/materials/wool_boucle.jpg" alt="Loop texture texture reference" loading="lazy" width="520" height="520"><figcaption>Loop texture</figcaption></figure>
-            <figure><img src="./assets/materials/poly_wool_herringbone.jpg" alt="Herringbone weave texture reference" loading="lazy" width="520" height="520"><figcaption>Herringbone weave</figcaption></figure>
-          </div>
-        </details>
-        <details name="installation-material">
-          <summary><img class="material-icon" src="./assets/materials/linoleum_brown.jpg" alt="" width="42" height="42"><span>Vinyl</span><i class="disclosure" aria-hidden="true"></i></summary>
-          <div class="swatches">
-            <figure><img src="./assets/materials/linoleum_brown.jpg" alt="Mottled finish texture reference" loading="lazy" width="520" height="520"><figcaption>Mottled finish</figcaption></figure>
-            <figure><img src="./assets/materials/terrazzo_tiles.jpg" alt="Terrazzo look texture reference" loading="lazy" width="520" height="520"><figcaption>Terrazzo look</figcaption></figure>
-            <figure><img src="./assets/materials/old_linoleum_flooring_01.jpg" alt="Patterned finish texture reference" loading="lazy" width="520" height="520"><figcaption>Patterned finish</figcaption></figure>
-          </div>
-        </details>
-        <details name="installation-material">
-          <summary><img class="material-icon" src="./assets/materials/laminate_floor.jpg" alt="" width="42" height="42"><span>Laminate</span><i class="disclosure" aria-hidden="true"></i></summary>
-          <div class="swatches">
-            <figure><img src="./assets/materials/laminate_floor.jpg" alt="Plank sample A texture reference" loading="lazy" width="520" height="520"><figcaption>Plank sample A</figcaption></figure>
-            <figure><img src="./assets/materials/laminate_floor_02.jpg" alt="Plank sample B texture reference" loading="lazy" width="520" height="520"><figcaption>Plank sample B</figcaption></figure>
-            <figure><img src="./assets/materials/laminate_floor_03.jpg" alt="Plank sample C texture reference" loading="lazy" width="520" height="520"><figcaption>Plank sample C</figcaption></figure>
-          </div>
-        </details>
-        <details name="installation-material">
-          <summary><img class="material-icon" src="./assets/materials/marble_tiles.jpg" alt="" width="42" height="42"><span>Luxury vinyl tile (LVT)</span><i class="disclosure" aria-hidden="true"></i></summary>
-          <div class="swatches">
-            <figure><img src="./assets/materials/marble_tiles.jpg" alt="Marble look texture reference" loading="lazy" width="520" height="520"><figcaption>Marble look</figcaption></figure>
-            <figure><img src="./assets/materials/slate_floor.jpg" alt="Slate look texture reference" loading="lazy" width="520" height="520"><figcaption>Slate look</figcaption></figure>
-            <figure><img src="./assets/materials/wood_floor.jpg" alt="Wood look texture reference" loading="lazy" width="520" height="520"><figcaption>Wood look</figcaption></figure>
-          </div>
-        </details>
-        <details name="installation-material">
-          <summary><img class="material-icon" src="./assets/materials/grass_ground.jpg" alt="" width="42" height="42"><span>Turf</span><i class="disclosure" aria-hidden="true"></i></summary>
-          <div class="swatches">
-            <figure><img src="./assets/materials/grass_ground.jpg" alt="Grass texture A texture reference" loading="lazy" width="520" height="520"><figcaption>Grass texture A</figcaption></figure>
-            <figure><img src="./assets/materials/leafy_grass.jpg" alt="Grass texture B texture reference" loading="lazy" width="520" height="520"><figcaption>Grass texture B</figcaption></figure>
-            <figure><img src="./assets/materials/sparse_grass.jpg" alt="Grass texture C texture reference" loading="lazy" width="520" height="520"><figcaption>Grass texture C</figcaption></figure>
-          </div>
-        </details>
+      <button type="button" class="material-choice" aria-haspopup="dialog" data-description="A soft, textured surface for lounges, booths, and event walkways." data-alt="Dark, close-cropped carpet pile">
+        <img src="./assets/materials/dirty_carpet.jpg" alt="" width="42" height="42"><span>Carpet</span>
+      </button>
+      <button type="button" class="material-choice" aria-haspopup="dialog" data-description="A smooth surface with a continuous look for dining areas and event spaces." data-alt="Warm brown mottled surface sample">
+        <img src="./assets/materials/linoleum_brown.jpg" alt="" width="42" height="42"><span>Vinyl</span>
+      </button>
+      <button type="button" class="material-choice" aria-haspopup="dialog" data-description="Wood-look planks bring grain and warmth to an interior." data-alt="Wood-grain plank sample">
+        <img src="./assets/materials/laminate_floor.jpg" alt="" width="42" height="42"><span>Laminate</span>
+      </button>
+      <button type="button" class="material-choice" aria-haspopup="dialog" data-description="Individual tiles give a floor a defined pattern, like the marble look shown here." data-alt="Pale marble-pattern tile sample">
+        <img src="./assets/materials/marble_tiles.jpg" alt="" width="42" height="42"><span>Luxury vinyl tile (LVT)</span>
+      </button>
+      <button type="button" class="material-choice" aria-haspopup="dialog" data-description="A grass-like surface that brings color and texture to outdoor event areas." data-alt="Green grass texture sample">
+        <img src="./assets/materials/grass_ground.jpg" alt="" width="42" height="42"><span>Turf</span>
+      </button>
     </div>
+    <dialog id="material-preview" aria-labelledby="preview-material" aria-describedby="preview-description">
+      <button class="preview-close" type="button" aria-label="Close material preview" autofocus>×</button>
+      <img class="preview-image" alt="" width="520" height="360">
+      <div class="preview-caption">
+        <h3 id="preview-material"></h3>
+        <p id="preview-description"></p>
+      </div>
+    </dialog>
   </div>
 </section>
 <section id="contact" class="wrap section contact"><div><div class="kicker"><span></span>Contact us</div><h2>Project inquiry</h2><p>Share the flooring you have in mind and the size of your space.</p></div>
